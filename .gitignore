@@ -1,0 +1,13 @@
+results/
+figures/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.env
+*.pdf
+*.png
+*.svg
+*.json
